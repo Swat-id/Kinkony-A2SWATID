@@ -1,0 +1,47 @@
+{
+  "firmware": {
+    "version": "v2.5.1",
+    "build_date": "2025-01-09",
+    "build_time": "15:30:00",
+    "file_name": "SWATID-A2_v2.5.1_OTA_FIXED.bin",
+    "file_size": 1182137,
+    "sha256": "a096a79c609e6b510bbdd3f866a69b29927e14b20b367a027bf728643cb41437",
+    "device_model": "SWATID-A2",
+    "description": "Controlador de acceso dual Wiegand con sincronización de tiempo mejorada",
+    "features": [
+      "Sincronización de tiempo mejorada con interfaz web",
+      "Gestión de memoria optimizada con punteros",
+      "Soporte para códigos locales y remotos",
+      "Modo torno configurable",
+      "Interfaz web responsive",
+      "Sincronización automática con navegador",
+      "Validación de tiempo en tiempo real"
+    ],
+    "changelog": {
+      "v2.5.1": [
+        "Mejorada la interfaz de sincronización de tiempo",
+        "Añadida visualización de hora del dispositivo y navegador",
+        "Simplificado el proceso de sincronización",
+        "Añadido JavaScript para obtener hora del navegador local",
+        "Mejorada la confirmación de sincronización",
+        "Optimizada la gestión de memoria con punteros",
+        "Corregida la funcionalidad OTA con mejor manejo de errores",
+        "Mejorado el JavaScript de carga de archivos con XMLHttpRequest",
+        "Añadida validación de confirmación antes de actualizar",
+        "Implementado timeout y mejor manejo de errores de conexión"
+      ]
+    },
+    "compatibility": {
+      "hardware": "ESP32-D0WD-V3",
+      "flash_size": "4MB",
+      "ram_size": "320KB",
+      "ethernet": "LAN8720",
+      "wiegand_ports": 2
+    },
+    "installation": {
+      "method": "OTA o cable",
+      "min_version": "v2.0.0",
+      "backup_recommended": true
+    }
+  }
+}

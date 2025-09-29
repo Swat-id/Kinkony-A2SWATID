@@ -1,0 +1,115 @@
+# PlatformIO
+.pio
+.piolibdeps
+.pioenvs
+.pioplus
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+
+# Build directories
+build/
+.pio/build/
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# PlatformIO specific
+.pio/libdeps/
+.pio/build/
+.pioenvs/
+.piolibdeps/
+.pioplus/
+
+# Arduino IDE
+*.ino.bak
+*.ino.orig
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Firmware binaries (opcional - descomenta si no quieres subir los .bin)
+# *.bin
+# *.hex
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules (si hay alguna herramienta web)
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
